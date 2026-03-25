@@ -1,0 +1,14 @@
+{
+  "name": "payperhit",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "api": "node apps/api/index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "viem": "^2.21.3"
+  }
+}
